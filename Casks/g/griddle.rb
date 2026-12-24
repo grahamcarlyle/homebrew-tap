@@ -1,6 +1,6 @@
 cask "griddle" do
-  version "54"
-  sha256 "1e82ec887e40d39fb103a0400969859c7c6701fb64d92980f551bff915020e63"
+  version "55"
+  sha256 "08c55edda10acddb9945d81fdc31996bcdf8af0b3f53eba8c667219407514110"
 
   url "https://github.com/grahamcarlyle/griddle/releases/download/v#{version}/Griddle.zip"
   name "Griddle"
