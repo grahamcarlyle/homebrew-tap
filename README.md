@@ -5,8 +5,7 @@ Personal Homebrew tap for [Griddle](https://github.com/grahamcarlyle/griddle).
 ## Install
 
 ```sh
-brew tap grahamcarlyle/tap
-brew install --cask griddle
+brew install --cask grahamcarlyle/tap/griddle
 ```
 
 ## Update
